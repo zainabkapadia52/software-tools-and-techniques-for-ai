@@ -7,6 +7,7 @@ import os
 app = FastAPI()
 
 ES_SERVER = os.environ.get("ES_HOST", "http://es_container:9200")
+INDEX = os.environ.get("ES_INDEX", "documents")
 # Credentials come from the environment, never from the code.
 # Leave ES_PASSWORD unset when Elasticsearch security is disabled (as in docker-compose.yml).
 ES_USER = os.environ.get("ES_USER", "elastic")

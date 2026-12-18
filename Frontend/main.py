@@ -1,12 +1,13 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
+import os
 import requests
 
 app = FastAPI()
 
 # Internal backend server address
-BACKEND_SERVER = "http://10.162.0.9:9567"
+BACKEND_SERVER = os.environ.get("BACKEND_URL", "http://10.162.0.9:9567")
 templates = Jinja2Templates(directory="templates")
 
 
