@@ -1,6 +1,6 @@
-# stt-lab11-model-quantization
+# mlp-model-quantization-sst2
 
-Lab 11 of Software Tools & Techniques: shrinking a trained model with quantization and measuring the trade-off.
+Shrinking a trained sentiment classifier with quantization and measuring the trade-off in size, speed and accuracy.
 
 1. **Data:** the SST-2 sentiment dataset (positive or negative sentences).
 2. **Features:** sentence embeddings from `bert-base-uncased`.
