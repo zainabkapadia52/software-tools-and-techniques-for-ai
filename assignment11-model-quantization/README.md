@@ -1,4 +1,4 @@
-# mlp-model-quantization-sst2
+# Assignment 11: Model Quantization
 
 Shrinking a trained sentiment classifier with quantization and measuring the trade-off in size, speed and accuracy.
 
